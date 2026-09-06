@@ -50,6 +50,8 @@ HTML = '''
         <span class="status-text" id="update_time">更新时间：--</span>
     </div>
     <div class="row">
+        <div class="card"><div class="number" id="window_size">5s</div><div class="label">当前窗口</div></div>
+        <div class="card"><div class="number" id="anomaly">🟢 正常</div><div class="label">异常状态</div></div>
         <div class="card"><div class="number" id="gmv">¥0.00</div><div class="label">最近5秒 GMV</div></div>
         <div class="card"><div class="number" id="orders">0</div><div class="label">最近5秒订单量</div></div>
         <div class="card"><div class="number" id="total_gmv">¥0.00</div><div class="label">累计 GMV</div></div>
